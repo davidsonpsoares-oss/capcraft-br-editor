@@ -1,6 +1,6 @@
 # Como recriar o projeto do zero
 
-Este guia parte de um computador limpo e termina no APK instalado. O projeto só foi compilado no Ubuntu dentro do Windows (WSL); outro Linux deve servir, mas não foi testado. Reserve cerca de 30 GB de disco. A primeira compilação baixa e monta o FFmpeg, então é bem mais demorada que as seguintes.
+Este guia parte de um computador limpo e termina no APK instalado. O projeto só foi compilado no Ubuntu dentro do Windows (WSL); outro Linux deve servir, mas não foi testado. Reserve cerca de 15 GB de disco, contando o Android SDK. Este guia foi conferido em 24 de dezembro de 2026, a partir de uma cópia nova deste repositório: com as ferramentas já instaladas, a primeira compilação levou cerca de 10 minutos em um PC de 8 núcleos.
 
 ## 1. Preparar o Linux
 
