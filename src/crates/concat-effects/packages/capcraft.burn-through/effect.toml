@@ -1,0 +1,27 @@
+format = 2
+
+# CapCraft's burn through. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.burn-through"
+name = "Burn Through"
+version = 1
+kind = "transition"
+category = "Paper"
+order = 63
+description = "A glowing hole opens in the middle of the outgoing shot and burns outwards, charring the picture ahead of it."
+
+[[param]]
+key = "embers"
+label = "Embers"
+type = "int"
+min = 0
+max = 100
+default = 65
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "circleopen"
+fallback = "cross-fade"

@@ -1,0 +1,37 @@
+format = 2
+
+# CapCraft's data sweep. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.data-sweep"
+name = "Data Sweep"
+version = 1
+kind = "transition"
+category = "Tech"
+order = 70
+description = "A wave of sorted pixels sweeps the frame, stretching both shots into streaks of colour before the next one resolves."
+
+[[param]]
+key = "direction"
+label = "Direction"
+type = "enum"
+min = 0
+max = 3
+default = 2
+values = [0, 1, 2, 3]
+labels = ["Right", "Left", "Down", "Up"]
+
+[[param]]
+key = "length"
+label = "Streak Length"
+type = "int"
+min = 10
+max = 100
+default = 55
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "wipedown"
+fallback = "cross-fade"

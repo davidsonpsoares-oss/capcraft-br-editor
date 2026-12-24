@@ -1,0 +1,26 @@
+format = 2
+
+# CapCraft's own filter. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.ebony-glow"
+name = "Ebony Glow"
+version = 1
+kind = "filter"
+category = "Portrait"
+order = 121
+intensity = "amount"
+description = "Made for deep skin: light brought back to the face, its warmth kept rich and never grey."
+
+[[param]]
+key = "amount"
+label = "Amount"
+min = 0
+max = 100
+default = 75
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

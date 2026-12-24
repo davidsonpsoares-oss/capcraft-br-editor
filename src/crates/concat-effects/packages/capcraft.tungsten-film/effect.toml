@@ -1,0 +1,26 @@
+format = 2
+
+# CapCraft's own filter. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.tungsten-film"
+name = "Tungsten Film"
+version = 1
+kind = "filter"
+category = "Film"
+order = 129
+intensity = "amount"
+description = "Indoor film stock used after dark: cyan-blue air, with lamps and faces staying warm."
+
+[[param]]
+key = "amount"
+label = "Amount"
+min = 0
+max = 100
+default = 70
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

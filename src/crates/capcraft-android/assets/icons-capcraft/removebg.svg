@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect data-layer="tone" fill="currentColor" stroke="none" x="14.7" y="4" width="3.2" height="3.2" rx="0.5"/>
+  <rect data-layer="tone" fill="currentColor" stroke="none" x="14.7" y="10.4" width="3.2" height="3.2" rx="0.5"/>
+  <rect data-layer="tone" fill="currentColor" stroke="none" x="14.7" y="16.8" width="3.2" height="3.2" rx="0.5"/>
+  <rect data-layer="tone" fill="currentColor" stroke="none" x="17.9" y="7.2" width="3.2" height="3.2" rx="0.5"/>
+  <rect data-layer="tone" fill="currentColor" stroke="none" x="17.9" y="13.6" width="3.2" height="3.2" rx="0.5"/>
+  <circle cx="8" cy="8.5" r="3.2"/>
+  <path d="M3 20a5 5.8 0 0 1 10 0Z"/>
+</svg>

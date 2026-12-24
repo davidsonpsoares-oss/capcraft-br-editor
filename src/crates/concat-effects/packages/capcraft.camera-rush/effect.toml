@@ -1,0 +1,37 @@
+format = 2
+
+# CapCraft's camera rush. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.camera-rush"
+name = "Camera Rush"
+version = 1
+kind = "transition"
+category = "Camera"
+order = 66
+description = "The camera rushes up or down past a blur of frames and lands on the incoming shot with a small bounce."
+
+[[param]]
+key = "direction"
+label = "Direction"
+type = "enum"
+min = 0
+max = 1
+default = 0
+values = [0, 1]
+labels = ["Up", "Down"]
+
+[[param]]
+key = "blur"
+label = "Blur"
+type = "int"
+min = 0
+max = 100
+default = 70
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "slideup"
+fallback = "cross-fade"

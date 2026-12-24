@@ -1,0 +1,36 @@
+format = 2
+
+# CapCraft's flip panels. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.flip-panels"
+name = "Flip Panels"
+version = 1
+kind = "transition"
+category = "3D"
+order = 67
+description = "The outgoing shot is cut into tall panels that turn over in depth, one after another, to show the incoming one."
+
+[[param]]
+key = "panels"
+label = "Panels"
+type = "int"
+min = 2
+max = 12
+default = 6
+step = 1
+
+[[param]]
+key = "direction"
+label = "Direction"
+type = "enum"
+min = 0
+max = 1
+default = 1
+values = [0, 1]
+labels = ["Left", "Right"]
+
+[transition]
+entry = "effect.wgsl"
+xfade = "hlslice"
+fallback = "cross-fade"

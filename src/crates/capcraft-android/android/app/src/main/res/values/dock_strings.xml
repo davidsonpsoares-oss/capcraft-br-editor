@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dock_tab_edit">Edit</string>
+    <string name="dock_tab_style">Style</string>
+    <string name="dock_tab_look">Look</string>
+    <string name="dock_tab_motion">Motion</string>
+    <string name="dock_tab_person">Person</string>
+    <string name="dock_tab_sound">Sound</string>
+    <string name="dock_tab_voice">Voice</string>
+    <string name="dock_canvas">Canvas</string>
+    <string name="dock_position">Position and size</string>
+    <string name="dock_recent">Recent</string>
+    <string name="dock_this_clip">In this clip</string>
+    <string name="dock_trending">Trending</string>
+    <string name="dock_nothing">No tool or effect by that name</string>
+    <string name="dock_overlay">Overlay</string>
+    <string name="dock_reframe">Reframe</string>
+    <string name="dock_track">Track</string>
+    <string name="dock_track_camera">Track camera</string>
+    <string name="dock_speed_normal">Speed</string>
+    <string name="dock_speed_curve">Speed curve</string>
+</resources>

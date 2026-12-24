@@ -1,0 +1,30 @@
+name: Teste em um celular
+description: Conte como o CapCraft BR se saiu no seu aparelho
+title: "[Teste] modelo do celular"
+labels: ["teste em celular"]
+body:
+  - type: input
+    id: modelo
+    attributes: { label: Modelo do celular, placeholder: "Ex.: Galaxy A54" }
+    validations: { required: true }
+  - type: input
+    id: sistema
+    attributes: { label: Versão do Android e memória, placeholder: "Ex.: Android 15, 6 GB" }
+    validations: { required: true }
+  - type: input
+    id: versao
+    attributes: { label: Versão do CapCraft BR, placeholder: "Ex.: 0.1.5" }
+    validations: { required: true }
+  - type: checkboxes
+    id: itens
+    attributes:
+      label: O que funcionou bem
+      options:
+        - label: Importar e dar play
+        - label: Efeitos, filtros e transições
+        - label: Legendas automáticas
+        - label: Texto atrás da pessoa
+        - label: Exportação, com som e imagem em sincronia
+  - type: textarea
+    id: detalhes
+    attributes: { label: Detalhes, description: "Tipo de vídeo usado (4K, HDR, duração), lentidão, calor ou qualquer falha." }

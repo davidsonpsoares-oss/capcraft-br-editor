@@ -1,0 +1,27 @@
+format = 2
+
+# CapCraft's paper tear. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.paper-tear"
+name = "Paper Tear"
+version = 1
+kind = "transition"
+category = "Paper"
+order = 61
+description = "The outgoing shot is ripped from top to bottom and its two halves pull away, white fibres along the tear."
+
+[[param]]
+key = "fibre"
+label = "Torn Edge"
+type = "int"
+min = 0
+max = 100
+default = 55
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "vertopen"
+fallback = "cross-fade"

@@ -1,0 +1,37 @@
+format = 2
+
+# CapCraft's spin blur. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.spin-blur"
+name = "Spin Blur"
+version = 1
+kind = "transition"
+category = "Spin"
+order = 69
+description = "The outgoing shot whirls into a circular blur and the incoming one spins out of it, slowing into place."
+
+[[param]]
+key = "angle"
+label = "Angle"
+type = "int"
+min = 45
+max = 360
+default = 180
+step = 5
+unit = "°"
+
+[[param]]
+key = "direction"
+label = "Direction"
+type = "enum"
+min = 0
+max = 1
+default = 0
+values = [0, 1]
+labels = ["Clockwise", "Counterclockwise"]
+
+[transition]
+entry = "effect.wgsl"
+xfade = "radial"
+fallback = "cross-fade"

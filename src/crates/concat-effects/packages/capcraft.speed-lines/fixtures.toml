@@ -1,0 +1,30 @@
+# Probed at the start of the timeline on a flat frame, so whatever moves stands
+# where it first is. Pinned from the GPU's own rendering of the shader as
+# first written; nothing changes at the lowest amount.
+
+[[probe]]
+name = "default, a grey"
+input = [0.18, 0.18, 0.18, 1]
+expect = [0.18005, 0.18005, 0.18005, 1.0]
+
+[[probe]]
+name = "default, a highlight past white"
+input = [4, 1, 0.05, 1]
+expect = [4.0, 1.0, 0.04999, 1.0]
+
+[[probe]]
+name = "default, half transparent"
+input = [0.5, 0.2, 0.1, 0.5]
+expect = [0.5, 0.19995, 0.09998, 0.5]
+
+[[probe]]
+name = "minimum, a grey as it was"
+at = "min"
+input = [0.18, 0.18, 0.18, 1]
+expect = [0.18005, 0.18005, 0.18005, 1.0]
+
+[[probe]]
+name = "maximum, a colour"
+at = "max"
+input = [0.6, 0.2, 0.05, 1]
+expect = [0.59961, 0.19995, 0.04999, 1.0]

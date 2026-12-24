@@ -1,0 +1,37 @@
+format = 2
+
+# CapCraft's elastic zoom. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.elastic-zoom"
+name = "Elastic Zoom"
+version = 1
+kind = "transition"
+category = "Zoom"
+order = 68
+description = "A blurred rush into the outgoing shot snaps to the incoming one, which springs and shakes into place."
+
+[[param]]
+key = "bounce"
+label = "Bounce"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[[param]]
+key = "shake"
+label = "Shake"
+type = "int"
+min = 0
+max = 100
+default = 40
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "zoomin"
+fallback = "cross-fade"

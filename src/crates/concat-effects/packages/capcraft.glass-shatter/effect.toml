@@ -1,0 +1,26 @@
+format = 2
+
+# CapCraft's glass shatter. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.glass-shatter"
+name = "Glass Shatter"
+version = 1
+kind = "transition"
+category = "Glass"
+order = 65
+description = "Cracks race across the outgoing shot, then it bursts into glinting shards that fly past and leave the next one."
+
+[[param]]
+key = "pieces"
+label = "Pieces"
+type = "int"
+min = 4
+max = 16
+default = 9
+step = 1
+
+[transition]
+entry = "effect.wgsl"
+xfade = "dissolve"
+fallback = "cross-fade"

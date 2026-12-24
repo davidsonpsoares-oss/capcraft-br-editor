@@ -1,0 +1,27 @@
+format = 2
+
+# CapCraft's tv off. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.tv-off"
+name = "TV Off"
+version = 1
+kind = "transition"
+category = "Tech"
+order = 73
+description = "The outgoing shot collapses to a bright line and a dot like an old television, then the incoming one switches on."
+
+[[param]]
+key = "glow"
+label = "Glow"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "fadeblack"
+fallback = "cross-fade"

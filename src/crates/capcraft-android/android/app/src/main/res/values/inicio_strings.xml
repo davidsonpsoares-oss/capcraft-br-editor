@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home, the media picker, export and the simple sheets. -->
+<resources>
+    <string name="inicio_welcome">What are we making today?</string>
+    <string name="inicio_continue">Continue editing</string>
+    <string name="inicio_recent">Recent projects</string>
+    <string name="inicio_see_all">See all</string>
+    <string name="inicio_edited">Edited %1$s</string>
+    <string name="inicio_empty_title">Your first video starts here</string>
+    <string name="inicio_empty_text">Choose videos and photos from your gallery to start a project.</string>
+    <string name="inicio_frames">Frames per second</string>
+    <string name="inicio_quality">Quality</string>
+    <string name="inicio_quality_low">Light</string>
+    <string name="inicio_quality_suggested">Ideal</string>
+    <string name="inicio_quality_high">High</string>
+    <string name="inicio_quality_custom">Set</string>
+    <string name="inicio_mbps">%1$d Mbps</string>
+    <string name="inicio_export_now">Export video</string>
+    <string name="inicio_export_gif">Export GIF</string>
+    <string name="inicio_export_photo">Save photo</string>
+    <string name="inicio_exporting">Exporting</string>
+    <string name="inicio_cancel_export">Cancel export</string>
+    <string name="inicio_ready">All done</string>
+    <string name="inicio_watch">Watch</string>
+    <string name="inicio_share">Share</string>
+    <string name="inicio_home">Home</string>
+    <string name="inicio_your_sounds">Your sounds</string>
+    <string name="inicio_bookmarks">Bookmarks</string>
+    <string name="inicio_no_sounds">No sound by that name.</string>
+    <string name="inicio_no_extracted">Sounds taken from your videos show here.</string>
+    <string name="inicio_choose">Choose</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What the libraries (effects, filters, transitions, animations, stickers) share. -->
+<resources>
+    <string name="lib_recent">Recent</string>
+    <string name="lib_new_shelf">New</string>
+    <string name="lib_new">New</string>
+    <string name="lib_nothing_found">Nothing by that name. Try another word or a category.</string>
+    <string name="lib_empty_kept">Press and hold an item to keep it here</string>
+    <string name="lib_empty_recent">What you use shows up here</string>
+    <string name="lib_nothing_here">Nothing here yet</string>
+    <string name="lib_strength">Strength</string>
+    <string name="lib_length">Length</string>
+    <string name="lib_pace">Pace of each round</string>
+    <string name="lib_body_stop">Stop</string>
+    <string name="lib_body_background_first">The background is ready. The person comes next.</string>
+    <string name="lib_shelf_shapes">Shapes</string>
+    <string name="lib_shelf_labels">Labels</string>
+    <string name="lib_shelf_doodles">Doodles</string>
+    <string name="lib_shelf_smileys">Smileys</string>
+    <string name="lib_shelf_hands">Hands</string>
+    <string name="lib_shelf_love">Love</string>
+    <string name="lib_shelf_party">Party</string>
+    <string name="lib_shelf_nature">Nature</string>
+    <string name="lib_shelf_food">Food</string>
+    <string name="lib_shelf_travel">Travel</string>
+    <string name="lib_shelf_things">Things</string>
+    <string name="lib_applied_but_keyed">Applied. Clips with keyframes of your own were left as they were.</string>
+</resources>

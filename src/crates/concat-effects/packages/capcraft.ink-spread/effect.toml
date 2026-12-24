@@ -1,0 +1,27 @@
+format = 2
+
+# CapCraft's ink spread. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.ink-spread"
+name = "Ink Spread"
+version = 1
+kind = "transition"
+category = "Liquid"
+order = 60
+description = "Drops of dark ink land on the outgoing shot, bleed into one another and clear to the incoming one."
+
+[[param]]
+key = "bleed"
+label = "Bleed"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "circleopen"
+fallback = "cross-fade"

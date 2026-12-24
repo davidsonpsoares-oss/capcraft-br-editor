@@ -1,0 +1,41 @@
+# Colours in the working space: linear light, 1.0 the white of an SDR
+# picture. Pinned from the shader as first written, so the look stays
+# what it was.
+
+[[probe]]
+name = "default, skin"
+input = [0.6, 0.35, 0.25, 1]
+expect = [0.62655, 0.36350, 0.25499, 1.0]
+
+[[probe]]
+name = "default, deep skin"
+input = [0.12, 0.06, 0.04, 1]
+expect = [0.11710, 0.05413, 0.03442, 1.0]
+
+[[probe]]
+name = "default, a sky"
+input = [0.1, 0.25, 0.6, 1]
+expect = [0.06147, 0.22864, 0.67391, 1.0]
+
+[[probe]]
+name = "default, white stays in range"
+input = [1, 1, 1, 1]
+expect = [1.00000, 1.00000, 1.00000, 1.0]
+
+[[probe]]
+name = "minimum, as shot"
+at = "min"
+input = [0.45, 0.4, 0.35, 1]
+expect = [0.45000, 0.40000, 0.35000, 1.0]
+
+[[probe]]
+name = "maximum, middle grey"
+at = "max"
+input = [0.18, 0.18, 0.18, 1]
+expect = [0.17898, 0.17898, 0.17898, 1.0]
+
+[[probe]]
+name = "maximum, foliage"
+at = "max"
+input = [0.12, 0.3, 0.08, 1]
+expect = [0.10507, 0.32048, 0.06255, 1.0]

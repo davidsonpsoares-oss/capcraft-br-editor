@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What the libraries (effects, filters, transitions, animations, stickers) share. -->
+<resources>
+    <string name="lib_recent">Recentes</string>
+    <string name="lib_new_shelf">Novos</string>
+    <string name="lib_new">Novo</string>
+    <string name="lib_nothing_found">Nada com esse nome. Tente outra palavra ou uma categoria.</string>
+    <string name="lib_empty_kept">Segure um item para guardar aqui</string>
+    <string name="lib_empty_recent">O que você usar aparece aqui</string>
+    <string name="lib_nothing_here">Nada aqui ainda</string>
+    <string name="lib_strength">Intensidade</string>
+    <string name="lib_length">Duração</string>
+    <string name="lib_pace">Tempo de cada volta</string>
+    <string name="lib_body_stop">Parar</string>
+    <string name="lib_body_background_first">O fundo já está pronto. Falta a pessoa.</string>
+    <string name="lib_shelf_shapes">Formas</string>
+    <string name="lib_shelf_labels">Etiquetas</string>
+    <string name="lib_shelf_doodles">Rabiscos</string>
+    <string name="lib_shelf_smileys">Carinhas</string>
+    <string name="lib_shelf_hands">Mãos</string>
+    <string name="lib_shelf_love">Amor</string>
+    <string name="lib_shelf_party">Festa</string>
+    <string name="lib_shelf_nature">Natureza</string>
+    <string name="lib_shelf_food">Comida</string>
+    <string name="lib_shelf_travel">Viagem</string>
+    <string name="lib_shelf_things">Objetos</string>
+    <string name="lib_applied_but_keyed">Aplicado. Os clipes com quadros-chave seus ficaram como estavam.</string>
+</resources>

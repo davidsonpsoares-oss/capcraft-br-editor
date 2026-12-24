@@ -1,0 +1,37 @@
+format = 2
+
+# CapCraft's color stripes. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.color-stripes"
+name = "Color Stripes"
+version = 1
+kind = "transition"
+category = "Wipe"
+order = 72
+description = "Bright diagonal ribbons race across the frame at their own pace and uncover the incoming shot behind them."
+
+[[param]]
+key = "palette"
+label = "Palette"
+type = "enum"
+min = 0
+max = 3
+default = 0
+values = [0, 1, 2, 3]
+labels = ["Sunset", "Neon", "Ocean", "Pastel"]
+
+[[param]]
+key = "direction"
+label = "Direction"
+type = "enum"
+min = 0
+max = 1
+default = 0
+values = [0, 1]
+labels = ["Right", "Left"]
+
+[transition]
+entry = "effect.wgsl"
+xfade = "wiperight"
+fallback = "cross-fade"

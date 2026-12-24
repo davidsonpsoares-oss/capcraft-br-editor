@@ -1,0 +1,390 @@
+format = 2
+[effect]
+id = "capcraft.timed-caption"
+name = "Timed captions"
+version = 1
+kind = "effect"
+category = "Text"
+order = 70
+intensity = "strength"
+description = "Internal word timing for caption titles."
+
+[[param]]
+key = "color"
+label = "color"
+type = "color"
+min = 0
+max = 4294967295
+default = 4292499711
+
+[[param]]
+key = "ink0"
+label = "ink0"
+type = "color"
+min = 0
+max = 4294967295
+default = 0
+
+[[param]]
+key = "ink1"
+label = "ink1"
+type = "color"
+min = 0
+max = 4294967295
+default = 0
+
+[[param]]
+key = "ink2"
+label = "ink2"
+type = "color"
+min = 0
+max = 4294967295
+default = 0
+
+[[param]]
+key = "ink3"
+label = "ink3"
+type = "color"
+min = 0
+max = 4294967295
+default = 0
+
+[[param]]
+key = "ink4"
+label = "ink4"
+type = "color"
+min = 0
+max = 4294967295
+default = 0
+
+[[param]]
+key = "ink5"
+label = "ink5"
+type = "color"
+min = 0
+max = 4294967295
+default = 0
+
+[[param]]
+key = "preset"
+label = "preset"
+type = "int"
+min = 0
+max = 24
+default = 1
+
+[[param]]
+key = "strength"
+label = "strength"
+
+min = 0
+max = 2
+default = 1
+
+[[param]]
+key = "duration"
+label = "duration"
+
+min = 0
+max = 2
+default = 0.18
+
+[[param]]
+key = "motion"
+label = "motion"
+
+min = 0
+max = 2
+default = 1
+
+[[param]]
+key = "begin0"
+label = "begin0"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "finish0"
+label = "finish0"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "left0"
+label = "left0"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "top0"
+label = "top0"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "wide0"
+label = "wide0"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "high0"
+label = "high0"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "begin1"
+label = "begin1"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "finish1"
+label = "finish1"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "left1"
+label = "left1"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "top1"
+label = "top1"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "wide1"
+label = "wide1"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "high1"
+label = "high1"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "begin2"
+label = "begin2"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "finish2"
+label = "finish2"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "left2"
+label = "left2"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "top2"
+label = "top2"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "wide2"
+label = "wide2"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "high2"
+label = "high2"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "begin3"
+label = "begin3"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "finish3"
+label = "finish3"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "left3"
+label = "left3"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "top3"
+label = "top3"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "wide3"
+label = "wide3"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "high3"
+label = "high3"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "begin4"
+label = "begin4"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "finish4"
+label = "finish4"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "left4"
+label = "left4"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "top4"
+label = "top4"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "wide4"
+label = "wide4"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "high4"
+label = "high4"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "begin5"
+label = "begin5"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "finish5"
+label = "finish5"
+
+min = -86400
+max = 86400
+default = 0
+
+[[param]]
+key = "left5"
+label = "left5"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "top5"
+label = "top5"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "wide5"
+label = "wide5"
+
+min = 0
+max = 2
+default = 0
+
+[[param]]
+key = "high5"
+label = "high5"
+
+min = 0
+max = 2
+default = 0
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

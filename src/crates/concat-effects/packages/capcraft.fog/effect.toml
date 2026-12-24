@@ -1,0 +1,52 @@
+format = 2
+
+# CapCraft's rolling fog: banks of mist folded by their own drift, over the foot of the
+# picture. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.fog"
+name = "Rolling Fog"
+version = 1
+kind = "effect"
+category = "Nature"
+order = 160
+intensity = "amount"
+description = "Soft banks of fog drift across the picture, thickest near the ground."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[[param]]
+key = "speed"
+label = "Speed"
+type = "int"
+min = 0
+max = 100
+default = 40
+step = 1
+unit = "%"
+
+[[param]]
+key = "height"
+label = "Height"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"
+
+[card]
+moment = 2.0

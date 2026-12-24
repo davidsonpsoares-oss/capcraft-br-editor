@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text panel tabs, kinds and search hints, resolved by builtinLabel from the English labels the panels keep internally. -->
+<resources>
+    <string name="ui_templates">Templates</string>
+    <string name="ui_fonts">Fonts</string>
+    <string name="ui_styles">Styles</string>
+    <string name="ui_bubbles">Bubbles</string>
+    <string name="ui_trending">Trending</string>
+    <string name="ui_kind_bold">Bold</string>
+    <string name="ui_kind_script">Script</string>
+    <string name="ui_kind_labels">Labels</string>
+    <string name="ui_kind_fun">Fun</string>
+    <string name="ui_kind_classic">Classic</string>
+    <string name="ui_kind_serif">Serif</string>
+    <string name="ui_glow">Glow</string>
+    <string name="ui_outline">Outline</string>
+    <string name="ui_gradient">Gradient</string>
+    <string name="ui_comic">Comic</string>
+    <string name="ui_stroke">Stroke</string>
+    <string name="ui_shadow">Shadow</string>
+    <string name="ui_spacing">Spacing</string>
+    <string name="ui_bold_italic">Bold italic</string>
+    <string name="ui_case">Case</string>
+    <string name="ui_search_fonts">Search fonts</string>
+    <string name="ui_search_templates">Search templates</string>
+    <string name="ui_search_effects">Search effects</string>
+    <string name="ui_search_transitions">Search transitions</string>
+    <string name="ui_search_sound_effects">Search sound effects</string>
+    <string name="ui_search_stickers">Search stickers</string>
+</resources>

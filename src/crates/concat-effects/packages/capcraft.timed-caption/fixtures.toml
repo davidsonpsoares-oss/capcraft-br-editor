@@ -1,0 +1,125 @@
+[[probe]]
+name = "timeless title"
+input = [0.18, 0.18, 0.18, 1]
+expect = [0.18, 0.18, 0.18, 1]
+
+[[probe]]
+name = "timeless min"
+at = "min"
+input = [0.18, 0.18, 0.18, 1]
+expect = [0.18, 0.18, 0.18, 1]
+
+[[probe]]
+name = "timeless max"
+at = "max"
+input = [0.18, 0.18, 0.18, 1]
+expect = [0.18, 0.18, 0.18, 1]
+
+# Word 0 covers the whole picture; a probe reads at clip time 0.
+[[probe]]
+name = "minimal: a word still to come waits faint"
+params = { preset = 6, begin0 = 0.5, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0.5, 0.5, 0.5, 0.35]
+
+[[probe]]
+name = "minimal: the word said starts faint and rises"
+params = { preset = 6, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0.5, 0.5, 0.5, 0.35]
+
+[[probe]]
+name = "cinematic: a word still to come is not there"
+params = { preset = 9, begin0 = 0.5, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0.5, 0.5, 0.5, 0]
+
+[[probe]]
+name = "cinematic: the word said fades in"
+params = { preset = 9, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0.5, 0.5, 0.5, 0.2]
+
+[[probe]]
+name = "one at a time: nothing before the first word"
+params = { preset = 8, begin0 = 0.5, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0, 0, 0, 0]
+
+[[probe]]
+name = "one at a time: a short pause keeps the last word"
+params = { preset = 8, begin0 = -0.6, finish0 = -0.2, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0.5, 0.5, 0.5, 1]
+
+[[probe]]
+name = "one at a time: a long pause clears it"
+params = { preset = 8, begin0 = -1.2, finish0 = -0.8, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0, 0, 0, 0]
+
+[[probe]]
+name = "podcast: a pill under the word said"
+params = { preset = 5, color = 4294967295, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0, 0, 0, 0]
+expect = [1, 1, 1, 0.9]
+
+[[probe]]
+name = "box: no pill, a plain box"
+params = { preset = 4, color = 4294967295, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0, 0, 0, 0]
+expect = [1, 1, 1, 1]
+
+[[probe]]
+name = "a word's own colour is the one it lights in"
+params = { preset = 4, color = 4294967295, ink0 = 4278190335, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0, 0, 0, 0]
+expect = [1, 0, 0, 1]
+
+[[probe]]
+name = "bounce: a word still to come is not there"
+params = { preset = 13, begin0 = 0.5, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0.5, 0.5, 0.5, 0]
+
+[[probe]]
+name = "rainbow: a word still to come is plain"
+params = { preset = 18, begin0 = 0.5, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0.5, 0.5, 0.5, 1]
+
+[[probe]]
+name = "marker: the stroke stays under a word already said"
+params = { preset = 20, color = 4278190335, begin0 = -1, finish0 = -0.5, wide0 = 1, high0 = 1 }
+input = [0, 0, 0, 0]
+expect = [1, 0, 0, 1]
+
+[[probe]]
+name = "slam: a word still to come is not there"
+params = { preset = 21, begin0 = 0.5, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [0.5, 0.5, 0.5, 1]
+expect = [0.5, 0.5, 0.5, 0]
+
+[[probe]]
+name = "bounce: with no motion the word stands in place, in its colour"
+params = { preset = 13, motion = 0, color = 4278190335, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [1, 1, 1, 1]
+expect = [1, 0, 0, 1]
+
+[[probe]]
+name = "pulse: with no motion the word stands in place, in its colour"
+params = { preset = 22, motion = 0, color = 4278190335, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [1, 1, 1, 1]
+expect = [1, 0, 0, 1]
+
+[[probe]]
+name = "jump: with no motion the word stands in place, in its colour"
+params = { preset = 23, motion = 0, color = 4278190335, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [1, 1, 1, 1]
+expect = [1, 0, 0, 1]
+
+[[probe]]
+name = "pop: with no motion the word stands in place, in its colour"
+params = { preset = 24, motion = 0, color = 4278190335, begin0 = 0, finish0 = 1, wide0 = 1, high0 = 1 }
+input = [1, 1, 1, 1]
+expect = [1, 0, 0, 1]

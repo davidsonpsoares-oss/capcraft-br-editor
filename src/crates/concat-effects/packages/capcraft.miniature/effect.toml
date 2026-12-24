@@ -1,0 +1,47 @@
+format = 2
+
+# CapCraft's miniature: a tilted lens's narrow band of focus. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.miniature"
+name = "Miniature"
+version = 1
+kind = "effect"
+category = "Blur"
+order = 175
+intensity = "amount"
+description = "A sharp band with the rest melting out of focus and richer colours, so a real scene looks like a toy model."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[[param]]
+key = "position"
+label = "Focus Position"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[[param]]
+key = "width"
+label = "Focus Width"
+type = "int"
+min = 0
+max = 100
+default = 40
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"

@@ -1,0 +1,40 @@
+format = 2
+
+# CapCraft's lightning: a darkened sky, a forked bolt and its flash. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.lightning"
+name = "Lightning"
+version = 1
+kind = "effect"
+category = "Nature"
+order = 162
+intensity = "amount"
+description = "The scene darkens to a storm, and forked lightning strikes and lights it up."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[[param]]
+key = "speed"
+label = "Frequency"
+type = "int"
+min = 0
+max = 100
+default = 30
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+
+[card]
+moment = 0.34

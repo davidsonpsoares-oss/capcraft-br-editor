@@ -1,0 +1,40 @@
+format = 2
+
+# CapCraft's shockwave: rings that bend the picture as they spread. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.shockwave"
+name = "Shockwave"
+version = 1
+kind = "effect"
+category = "Distort"
+order = 176
+intensity = "amount"
+description = "Rings of force burst from the middle, bending the picture and splitting its colours as they pass."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[[param]]
+key = "speed"
+label = "Speed"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+
+[card]
+moment = 0.45

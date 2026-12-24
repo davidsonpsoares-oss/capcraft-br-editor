@@ -1,0 +1,51 @@
+format = 2
+
+# CapCraft's pencil sketch: outlines and hatching on paper, redrawn a few times a second. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.pencil-sketch"
+name = "Pencil Sketch"
+version = 1
+kind = "effect"
+category = "Stylize"
+order = 174
+intensity = "amount"
+description = "The picture redrawn in pencil on paper: outlines, hatched shadows and a hand's slight wobble."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 100
+step = 1
+unit = "%"
+
+[[param]]
+key = "detail"
+label = "Detail"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[[param]]
+key = "colour"
+label = "Colour"
+type = "int"
+min = 0
+max = 100
+default = 0
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"
+
+[card]
+moment = 0.5

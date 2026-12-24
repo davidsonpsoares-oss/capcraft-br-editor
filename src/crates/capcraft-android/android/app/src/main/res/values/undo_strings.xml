@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The undo and redo notices, and the names of steps not named elsewhere (history.rs). -->
+<resources>
+    <string name="undo_step">Undo: %1$s</string>
+    <string name="redo_step">Redo: %1$s</string>
+    <string name="ui_step_add_clip">Add clip</string>
+    <string name="ui_step_add_effect">Add effect</string>
+    <string name="ui_step_add_sticker">Add sticker</string>
+    <string name="ui_step_animation">Animation</string>
+    <string name="ui_step_enhance">Enhance</string>
+    <string name="ui_step_format">Format</string>
+    <string name="ui_step_keyframe">Keyframe</string>
+    <string name="ui_step_merge">Merge</string>
+    <string name="ui_step_move">Move</string>
+    <string name="ui_step_trim">Trim</string>
+</resources>

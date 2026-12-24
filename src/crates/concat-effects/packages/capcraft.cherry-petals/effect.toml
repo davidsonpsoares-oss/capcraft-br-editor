@@ -1,0 +1,51 @@
+format = 2
+
+# CapCraft's cherry petals: blossom petals turning on a light wind. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.cherry-petals"
+name = "Cherry Petals"
+version = 1
+kind = "effect"
+category = "Nature"
+order = 163
+intensity = "amount"
+description = "Pink blossom petals turn and drift down on a light wind, some near, some far."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[[param]]
+key = "speed"
+label = "Speed"
+type = "int"
+min = 0
+max = 100
+default = 40
+step = 1
+unit = "%"
+
+[[param]]
+key = "size"
+label = "Size"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"
+
+[card]
+moment = 2.0

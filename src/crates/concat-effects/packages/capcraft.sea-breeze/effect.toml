@@ -1,0 +1,26 @@
+format = 2
+
+# CapCraft's own filter. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.sea-breeze"
+name = "Sea Breeze"
+version = 1
+kind = "filter"
+category = "Vibe"
+order = 143
+intensity = "amount"
+description = "Light, airy and a little minty, with skin kept warm."
+
+[[param]]
+key = "amount"
+label = "Amount"
+min = 0
+max = 100
+default = 70
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"

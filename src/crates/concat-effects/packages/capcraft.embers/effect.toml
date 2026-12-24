@@ -1,0 +1,50 @@
+format = 2
+
+# CapCraft's embers: sparks rising from a fire below the frame. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.embers"
+name = "Embers"
+version = 1
+kind = "effect"
+category = "Nature"
+order = 161
+intensity = "amount"
+description = "Glowing sparks rise on the heat of a fire below the frame, swaying and dying as they climb."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[[param]]
+key = "speed"
+label = "Speed"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[[param]]
+key = "size"
+label = "Size"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+
+[card]
+moment = 2.0

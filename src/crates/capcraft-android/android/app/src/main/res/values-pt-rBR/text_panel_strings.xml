@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text panel tabs, kinds and search hints, resolved by builtinLabel from the English labels the panels keep internally. -->
+<resources>
+    <string name="ui_templates">Modelos</string>
+    <string name="ui_fonts">Fontes</string>
+    <string name="ui_styles">Estilos</string>
+    <string name="ui_bubbles">Balões</string>
+    <string name="ui_trending">Em alta</string>
+    <string name="ui_kind_bold">Fortes</string>
+    <string name="ui_kind_script">Cursivas</string>
+    <string name="ui_kind_labels">Etiquetas</string>
+    <string name="ui_kind_fun">Divertidas</string>
+    <string name="ui_kind_classic">Clássicas</string>
+    <string name="ui_kind_serif">Serifadas</string>
+    <string name="ui_glow">Brilho</string>
+    <string name="ui_outline">Vazado</string>
+    <string name="ui_gradient">Gradiente</string>
+    <string name="ui_comic">Quadrinhos</string>
+    <string name="ui_stroke">Contorno</string>
+    <string name="ui_shadow">Sombra</string>
+    <string name="ui_spacing">Espaçamento</string>
+    <string name="ui_bold_italic">Negrito e itálico</string>
+    <string name="ui_case">Maiúsculas</string>
+    <string name="ui_search_fonts">Buscar fontes</string>
+    <string name="ui_search_templates">Buscar modelos</string>
+    <string name="ui_search_effects">Buscar efeitos</string>
+    <string name="ui_search_transitions">Buscar transições</string>
+    <string name="ui_search_sound_effects">Buscar efeitos sonoros</string>
+    <string name="ui_search_stickers">Buscar figurinhas</string>
+</resources>

@@ -1,0 +1,17 @@
+name: Relatar uma falha
+description: Algo travou, fechou ou saiu errado
+title: "[Falha] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: passos
+    attributes: { label: O que você fez, placeholder: "1. Abri...\n2. Toquei em..." }
+    validations: { required: true }
+  - type: textarea
+    id: resultado
+    attributes: { label: O que aconteceu e o que você esperava }
+    validations: { required: true }
+  - type: input
+    id: aparelho
+    attributes: { label: "Celular, versão do Android e versão do app" }
+    validations: { required: true }

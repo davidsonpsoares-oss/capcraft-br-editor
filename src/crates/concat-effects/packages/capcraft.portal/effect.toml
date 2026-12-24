@@ -1,0 +1,37 @@
+format = 2
+
+# CapCraft's portal. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.portal"
+name = "Portal"
+version = 1
+kind = "transition"
+category = "Distort"
+order = 64
+description = "A ring of energy opens in the middle, bending the outgoing shot around it, with the incoming one swirling inside."
+
+[[param]]
+key = "color"
+label = "Color"
+type = "enum"
+min = 0
+max = 3
+default = 0
+values = [0, 1, 2, 3]
+labels = ["Orange", "Blue", "Purple", "Green"]
+
+[[param]]
+key = "glow"
+label = "Glow"
+type = "int"
+min = 0
+max = 100
+default = 65
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "circleopen"
+fallback = "cross-fade"

@@ -1,0 +1,25 @@
+# A cut from one colour to another, at the probed pixel near the middle.
+# Pinned from the shader as first written, so the look stays what it was.
+
+[[probe]]
+name = "default"
+input = [0.8, 0.5, 0.3, 1.0]
+to = [0.05, 0.15, 0.4, 1.0]
+progress = 0.37
+expect = [0.0066109, 0.011063, 0.033783, 1.0]
+
+[[probe]]
+name = "minimum"
+at = "min"
+input = [0.8, 0.5, 0.3, 1.0]
+to = [0.05, 0.15, 0.4, 1.0]
+progress = 0.37
+expect = [0.0084381, 0.020203, 0.074951, 1.0]
+
+[[probe]]
+name = "maximum, later"
+at = "max"
+input = [0.8, 0.5, 0.3, 1.0]
+to = [0.05, 0.15, 0.4, 1.0]
+progress = 0.68
+expect = [0.04657, 0.14026, 0.38086, 1.0]

@@ -1,0 +1,41 @@
+format = 2
+
+# CapCraft's thermal camera: brightness shown as heat. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.thermal"
+name = "Thermal Camera"
+version = 1
+kind = "effect"
+category = "Camera"
+order = 172
+intensity = "amount"
+description = "Brightness turned to heat: deep blue for the cold, through magenta and orange, to white for the hottest."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 100
+step = 1
+unit = "%"
+
+[[param]]
+key = "contrast"
+label = "Contrast"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"
+
+[card]
+moment = 1.0

@@ -1,0 +1,41 @@
+format = 2
+
+# CapCraft's night vision: the picture through a light-boosting night scope. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.night-vision"
+name = "Night Vision"
+version = 1
+kind = "effect"
+category = "Camera"
+order = 171
+intensity = "amount"
+description = "Seen through a night scope: boosted green light, bloom, sparkling noise and a dark round edge."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 100
+step = 1
+unit = "%"
+
+[[param]]
+key = "grain"
+label = "Grain"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"
+
+[card]
+moment = 1.0

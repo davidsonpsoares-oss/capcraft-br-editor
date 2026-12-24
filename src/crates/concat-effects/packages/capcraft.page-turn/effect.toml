@@ -1,0 +1,37 @@
+format = 2
+
+# CapCraft's page turn. Written for CapCraft for Android (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.page-turn"
+name = "Page Turn"
+version = 1
+kind = "transition"
+category = "Paper"
+order = 62
+description = "The outgoing shot curls up from a lower corner and turns over like the page of a magazine."
+
+[[param]]
+key = "direction"
+label = "Direction"
+type = "enum"
+min = 0
+max = 1
+default = 0
+values = [0, 1]
+labels = ["Left", "Right"]
+
+[[param]]
+key = "curl"
+label = "Curl"
+type = "int"
+min = 0
+max = 100
+default = 45
+step = 1
+unit = "%"
+
+[transition]
+entry = "effect.wgsl"
+xfade = "diagbr"
+fallback = "cross-fade"

@@ -1,0 +1,51 @@
+format = 2
+
+# CapCraft's speed lines: white wedges closing in on the middle. Written for CapCraft for Android
+# (AGPL-3.0-or-later).
+
+[effect]
+id = "capcraft.speed-lines"
+name = "Speed Lines"
+version = 1
+kind = "effect"
+category = "Comics"
+order = 173
+intensity = "amount"
+description = "White action lines burst in from the edges and jump about, as in a comic's fastest panel."
+
+[[param]]
+key = "amount"
+label = "Amount"
+type = "int"
+min = 0
+max = 100
+default = 60
+step = 1
+unit = "%"
+
+[[param]]
+key = "speed"
+label = "Speed"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[[param]]
+key = "spot"
+label = "Clear Centre"
+type = "int"
+min = 0
+max = 100
+default = 50
+step = 1
+unit = "%"
+
+[wgsl]
+entry = "effect.wgsl"
+space = "display"
+
+[card]
+moment = 0.5
